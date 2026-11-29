@@ -1,5 +1,5 @@
 // Service worker de Nexus Vocacional. Al cambiar cualquier archivo, subí el número de versión (V).
-const V = 'nexus-vocacional-v3';
+const V = 'nexus-vocacional-v4';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'maskable-512.png', 'apple-touch-icon.png', 'favicon-32.png'];
 
 self.addEventListener('install', e => {
