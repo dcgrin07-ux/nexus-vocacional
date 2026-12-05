@@ -1,0 +1,3 @@
+{
+  "id":"./","name":"Nexus Vocacional · SOVI","short_name":"Nexus SOVI","description":"Sistema de orientación vocacional informatizado · Nexus Digital","lang":"es","start_url":"./","scope":"./","display":"standalone","orientation":"any","background_color":"#090608","theme_color":"#150507","categories":["education"],"icons":[{"src":"icon-192.jpg","sizes":"192x192","type":"image/jpeg","purpose":"any"},{"src":"icon-512.jpg","sizes":"512x512","type":"image/jpeg","purpose":"any"}]
+}
