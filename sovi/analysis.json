@@ -1,0 +1,282 @@
+{
+  "iami": {
+    "LING": [
+      "Confianza para comprender, analizar y comunicar ideas con palabras, oralmente y por escrito.",
+      "Una puntuación alta invita a explorar lectura, escritura, argumentación, enseñanza y comunicación. Una baja indica menor confianza declarada en esas tareas, no falta de capacidad; conviene probarlas con práctica y apoyos."
+    ],
+    "LOG": [
+      "Confianza para trabajar con números, patrones, secuencias y relaciones causa-efecto.",
+      "Si destaca, explorá análisis cuantitativo, ciencias, programación o economía. Un nivel menor puede reflejar menos práctica o confianza, no un límite de aprendizaje."
+    ],
+    "ESP": [
+      "Confianza para imaginar formas, ubicaciones, planos y transformaciones visuales o tridimensionales.",
+      "Si destaca, probá diseño, arquitectura, representación técnica, navegación o lectura de mapas. Contrastalo con experiencias concretas e interés sostenido."
+    ],
+    "MUS": [
+      "Confianza para percibir, recordar, interpretar, crear u organizar sonidos, ritmos y melodías.",
+      "Si destaca, explorá interpretación, composición, producción sonora o enseñanza musical. El acceso a instrumentos y la práctica influyen; el puntaje no mide talento objetivo."
+    ],
+    "INT": [
+      "Confianza para comprender a otras personas, comunicarse, cooperar y participar en grupos.",
+      "Puede orientar experiencias de acompañamiento, mediación, enseñanza o coordinación. Considerá también comodidad con la exposición social y los límites emocionales de cada tarea."
+    ],
+    "CIN": [
+      "Confianza para usar el movimiento y la coordinación corporal, manipular objetos y aprender haciendo.",
+      "Si destaca, probá tareas prácticas, deportivas, expresivas, técnicas o de intervención corporal. Una puntuación baja no descarta estas opciones: explorá práctica y comodidad física."
+    ],
+    "INTRA": [
+      "Confianza para reconocer emociones, motivos, fortalezas, límites y metas propias.",
+      "Puede acompañar actividades autónomas, reflexivas o de investigación. No equivale a preferir trabajar en soledad ni determina una carrera psicológica."
+    ],
+    "NAT": [
+      "Confianza para observar, comparar y comprender seres vivos, materiales y fenómenos del ambiente.",
+      "Si destaca, investigá biología, salud ambiental, agronomía, veterinaria o conservación. Diferenciá interés por la naturaleza de disposición a las condiciones de campo."
+    ]
+  },
+  "cipr": {
+    "CAL": {
+      "careers": [
+        "Contador/a público/a",
+        "Analista contable o impositivo",
+        "Licenciatura en Administración",
+        "Economía",
+        "Actuario/a",
+        "Analista de datos de negocio"
+      ],
+      "market": "Administración, contabilidad y finanzas representó 12,7% de avisos ZonaJobs en agosto de 2026; comercial/ventas/negocios, 24,9%. Son áreas de avisos, no garantías por título.",
+      "tags": [
+        0,
+        1,
+        2,
+        5
+      ]
+    },
+    "CIE": {
+      "careers": [
+        "Bioquímica",
+        "Licenciatura en Química",
+        "Biotecnología",
+        "Licenciatura en Física",
+        "Ciencia de Datos",
+        "Control de calidad de alimentos o fármacos"
+      ],
+      "market": "Las fuentes consultadas no identifican demanda uniforme de carreras científicas. Producción/manufactura y salud aparecen en avisos; dependen de región y especialización.",
+      "tags": [
+        4
+      ]
+    },
+    "DIS": {
+      "careers": [
+        "Diseño Industrial",
+        "Diseño UX/UI",
+        "Arquitectura",
+        "Diseño Gráfico",
+        "Diseño de Producto",
+        "Diseño de Indumentaria"
+      ],
+      "market": "Las fuentes de avisos no aíslan títulos de diseño. Producción/manufactura (9,2% de avisos en agosto de 2026) es un sector relacionado, no una promesa para diseñadores.",
+      "tags": [
+        0
+      ]
+    },
+    "TEC": {
+      "careers": [
+        "Ingeniería en Sistemas o Informática",
+        "Ingeniería Electrónica",
+        "Mecatrónica o Automatización",
+        "Ciberseguridad",
+        "Desarrollo de Software",
+        "Técnico/a en redes, electricidad o mantenimiento"
+      ],
+      "market": "Señal mixta: tecnología/sistemas fue 5,6% de avisos ZonaJobs en agosto de 2026 (−1,12 puntos frente a julio). CESSI/OPSSI informó estancamiento del empleo software en el primer semestre de 2026, aunque es un sector grande.",
+      "tags": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "GEO": {
+      "careers": [
+        "Geología",
+        "Ingeniería en Minas",
+        "Geofísica",
+        "Ingeniería en Petróleo",
+        "Meteorología",
+        "Geomática o Cartografía"
+      ],
+      "market": "Minería aumentó 21,4% el empleo registrado entre 2015 y 2025. Energía y Servicios Públicos reportó dificultades de cobertura; las oportunidades son regionales y cíclicas.",
+      "tags": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "NAT": {
+      "careers": [
+        "Ingeniería Ambiental",
+        "Ciencias Ambientales",
+        "Ingeniería Agronómica",
+        "Veterinaria",
+        "Energías Renovables",
+        "Bromatología o Ciencia de Alimentos"
+      ],
+      "market": "Sustentabilidad y ambiente fue una competencia difícil de encontrar para 12% de empleadores encuestados por Manpower en 2025; energía también reportó dificultades. No equivale a vacantes garantizadas.",
+      "tags": [
+        0,
+        4
+      ]
+    },
+    "SAN": {
+      "careers": [
+        "Enfermería",
+        "Medicina",
+        "Kinesiología y Fisiatría",
+        "Farmacia",
+        "Técnico/a en laboratorio clínico",
+        "Nutrición"
+      ],
+      "market": "En Manpower 2025, 70% de empleadores de Sanidad/Ciencias de la Vida declaró dificultad para cubrir puestos; salud fue 4,8% de avisos ZonaJobs (agosto de 2026). Dificultad de cobertura no significa vacantes garantizadas.",
+      "tags": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "ASI": {
+      "careers": [
+        "Trabajo Social",
+        "Terapia Ocupacional",
+        "Psicopedagogía",
+        "Enfermería",
+        "Acompañamiento Terapéutico",
+        "Educación Especial"
+      ],
+      "market": "La señal cercana es sanitaria: 70% de empleadores de Sanidad/Ciencias de la Vida reportó dificultad de cobertura en 2025. Esto no representa demanda de todas las profesiones asistenciales.",
+      "tags": [
+        1,
+        3
+      ]
+    },
+    "JUR": {
+      "careers": [
+        "Abogacía",
+        "Escribanía",
+        "Criminalística",
+        "Relaciones Laborales",
+        "Compliance y prevención de riesgos",
+        "Administración Pública"
+      ],
+      "market": "No se observa demanda masiva de títulos jurídicos en las fuentes revisadas. Riesgo, asesoría y gobernanza fueron competencias difíciles para 11% de empleadores (Manpower 2025), un nicho especializado.",
+      "tags": [
+        4
+      ]
+    },
+    "ECO": {
+      "careers": [
+        "Contador/a público/a",
+        "Licenciatura en Economía",
+        "Finanzas o Administración Financiera",
+        "Actuario/a",
+        "Comercio Internacional",
+        "Analista de control de gestión o BI"
+      ],
+      "market": "Administración/contabilidad/finanzas concentró 12,7% y comercial/ventas/negocios 24,9% de avisos ZonaJobs en agosto de 2026. Áreas ocupacionales, no tasas de empleo por carrera.",
+      "tags": [
+        0,
+        1,
+        2,
+        4,
+        5
+      ]
+    },
+    "COM": {
+      "careers": [
+        "Marketing y Publicidad",
+        "Comunicación Digital",
+        "Periodismo",
+        "Relaciones Públicas",
+        "Producción Audiovisual",
+        "Ventas consultivas o Gestión Comercial"
+      ],
+      "market": "La señal más fuerte es el área comercial/ventas/negocios (24,9% de avisos en agosto de 2026); es una salida relacionada, no equivalente a toda comunicación social.",
+      "tags": [
+        0,
+        5
+      ]
+    },
+    "HUM": {
+      "careers": [
+        "Psicología",
+        "Profesorado o Licenciatura en Educación",
+        "Sociología",
+        "Historia",
+        "Antropología",
+        "Ciencia Política"
+      ],
+      "market": "Las fuentes consultadas no muestran demanda alta común para estas carreras. Contrastar especialidad, concursos y empleadores locales.",
+      "tags": []
+    },
+    "ART": {
+      "careers": [
+        "Diseño Gráfico",
+        "Artes Visuales",
+        "Animación y Arte Digital",
+        "Diseño de Indumentaria",
+        "Escenografía",
+        "Arquitectura"
+      ],
+      "market": "No hay señal amplia de vacantes para carreras artísticas en las fuentes consultadas. Portfolio, proyectos, docencia y región influyen en la inserción.",
+      "tags": [
+        5
+      ]
+    },
+    "MUS": {
+      "careers": [
+        "Música o Composición",
+        "Profesorado de Música",
+        "Producción Musical",
+        "Ingeniería de Sonido",
+        "Musicoterapia",
+        "Técnico/a en sonido en vivo"
+      ],
+      "market": "No se encontraron datos nacionales comparables de avisos por carrera musical. Revisar instituciones, circuitos culturales y oportunidades locales.",
+      "tags": []
+    },
+    "LIN": {
+      "careers": [
+        "Traductorado Público",
+        "Profesorado de lenguas",
+        "Traducción Técnica y Localización",
+        "Lingüística",
+        "Redacción Técnica",
+        "Edición y Corrección"
+      ],
+      "market": "Las fuentes consultadas no publican demanda alta por carrera lingüística. Especialización sectorial, idiomas y herramientas digitales pueden ampliar contextos.",
+      "tags": [
+        2,
+        4
+      ]
+    }
+  },
+  "sources": [
+    [
+      "Observatorio Cámara Argentina · avisos de agosto de 2026",
+      "https://camaraargentina.com.ar/wp-content/uploads/2026/10/Informe_empleabilidad_agosto_2026-1_compressed.pdf"
+    ],
+    [
+      "ManpowerGroup · Escasez de Talento Argentina 2025",
+      "https://www.manpowergroup.com.ar/wps/wcm/connect/manpowergroup/955f4bc8-2155-43e1-b183-c592206eb3c3/Escasez%2Bde%2BTalento%2B2025.pdf?MOD=AJPERES#page=6"
+    ],
+    [
+      "CESSI/OPSSI · Reporte de la industria del software, octubre 2026",
+      "https://cessi.org.ar/wp-content/uploads/2026/11/Reporte-Industria-Software-OPSSI-octubre-2026.pdf"
+    ]
+  ]
+}

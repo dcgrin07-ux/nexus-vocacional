@@ -1,5 +1,9 @@
 # Nexus SOVI
 
-Aplicación instalable de orientación vocacional con los instrumentos IAMI y CIP-R. Cada evaluación conserva el informe completo por áreas y sus gráficos, y permite guardar el PDF y los datos JSON (`schemaVersion: 1`) para integrar los resultados con otras aplicaciones Nexus.
+Aplicación instalable con IAMI y CIP-R. La persona evaluada responde y comparte un código; el profesional abre el informe con su clave local. Los resultados completos se guardan como PDF y JSON compatible con el esquema Nexus (`schemaVersion: 1`). Incluye historial local.
 
-La app funciona en el navegador y mantiene un historial local en el dispositivo. Los ítems y criterios de corrección corresponden a los materiales SOVI-3 proporcionados para este proyecto. Los resultados son insumos de orientación y requieren interpretación profesional.
+- `data.json`: ítems y estructura de áreas de los materiales SOVI-3 proporcionados para este proyecto.
+- `analysis.json`: lecturas IAMI, opciones de carrera CIP-R y referencias laborales fechadas.
+- `manifest.webmanifest`, `sw.js` e iconos: instalación y uso PWA.
+
+Los resultados son insumos de orientación y requieren interpretación profesional. La clave profesional queda guardada en el dispositivo donde se crea.
